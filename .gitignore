@@ -1,2 +1,33 @@
-.history/
+# Session data — kept locally, not committed
+analysis/data/*
+analysis/sessions/*
+!analysis/data/.gitkeep
+!analysis/sessions/.gitkeep
+
+# Python
+piezo_env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# macOS
 .DS_Store
+.AppleDouble
+
+# STM32CubeIDE build artifacts
+Piezo_Fitness_Device/**/.metadata/
+Piezo_Fitness_Device/**/Debug/
+Piezo_Fitness_Device/**/Release/
+Piezo_Fitness_Device/**/*.d
+Piezo_Fitness_Device/**/*.o
+Piezo_Fitness_Device/**/*.a
+Piezo_Fitness_Device/**/*.elf
+Piezo_Fitness_Device/**/*.bin
+Piezo_Fitness_Device/**/*.hex
+Piezo_Fitness_Device/**/*.map
+Piezo_Fitness_Device/**/*.su
+Piezo_Fitness_Device/**/*.cyclo
