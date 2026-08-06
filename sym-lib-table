@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Piezo_Audio")(type "KiCad")(uri "${KIPRJMOD}/Piezo_Audio.kicad_sym")(options "")(descr "Project-local verified symbols"))
+	(lib (name "Piezo_MCU")(type "KiCad")(uri "${KIPRJMOD}/Piezo_MCU.kicad_sym")(options "")(descr "Project-local pinned STM32H755 symbol"))
+	(lib (name "Piezo_TPS63070")(type "KiCad")(uri "${KIPRJMOD}/Piezo_TPS63070.kicad_sym")(options "")(descr "Project-local pinned TPS63070 symbol"))
+)

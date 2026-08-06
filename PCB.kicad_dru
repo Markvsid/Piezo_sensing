@@ -1,0 +1,10 @@
+(version 1)
+
+  (rule "U5 manufacturer-defined pad clearance"
+      (constraint clearance (min 0.15mm))
+      (condition "A.memberOfFootprint('U5') && B.memberOfFootprint('U5')")
+  )
+(rule "J1 manufacturer copper-to-NPTH clearance"
+      (constraint edge_clearance (min 0.20mm))
+      (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
+  )

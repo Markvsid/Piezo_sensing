@@ -1,0 +1,15 @@
+LTspice 26.0.2 for MacOS
+Circuit: /Users/marksidorov/Documents/DSP/Piezo_Running_Audio/PCB/charge_amp_sim.net
+Start Time: Tue Jul 14 19:11:15 2026
+solver = Normal
+Maximum thread count: 11
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1.867 seconds.
+
+Files loaded:
+/Users/marksidorov/Documents/DSP/Piezo_Running_Audio/PCB/charge_amp_sim.net
+/Users/marksidorov/Library/Application Support/LTspice/Bottles/ltspice/drive_c/users/crossover/AppData/Local/LTspice/lib/sub/UniversalOpAmp1.lib
+

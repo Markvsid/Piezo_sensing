@@ -1,0 +1,121 @@
+PIEZO RUNNING AUDIO - FOOTPRINT ASSIGNMENTS
+Generated: 2026-08-02
+Source schematic: PCB.kicad_sch
+
+This manifest records the footprints assigned to the 99 physical components
+placed in the KiCad schematic.
+
+Reference | Value                        | KiCad footprint
+----------+------------------------------+---------------------------------------------------------------
+C1        | 1uF                          | Capacitor_SMD:C_0603_1608Metric
+C2        | 1 uF                         | Capacitor_SMD:C_0603_1608Metric
+C3        | 47 uF                        | Capacitor_SMD:C_1210_3225Metric
+C4        | 10 uF                        | Capacitor_SMD:C_0805_2012Metric
+C5        | 100 nF                       | Capacitor_SMD:C_0603_1608Metric
+C6        | 10uF                         | Capacitor_SMD:C_0603_1608Metric
+C7        | 22uF                         | Capacitor_SMD:C_0603_1608Metric
+C8        | 22uF                         | Capacitor_SMD:C_0603_1608Metric
+C9        | 22uF                         | Capacitor_SMD:C_0603_1608Metric
+C10       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C11       | 10nF                         | Capacitor_SMD:C_0603_1608Metric
+C12       | 1uF                          | Capacitor_SMD:C_0603_1608Metric
+C13       | 150nF                        | Capacitor_SMD:C_0603_1608Metric
+C14       | 10uF                         | Capacitor_SMD:C_0805_2012Metric
+C15       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C16       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C17       | 10pF                         | Capacitor_SMD:C_0402_1005Metric
+C18       | 10pF                         | Capacitor_SMD:C_0402_1005Metric
+C19       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C20       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C21       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C22       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C23       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C24       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C25       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C26       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C27       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C28       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C29       | 4.7uF                        | Capacitor_SMD:C_0805_2012Metric
+C30       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C31       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C32       | 4.7uF                        | Capacitor_SMD:C_0805_2012Metric
+C33       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C34       | 1uF                          | Capacitor_SMD:C_0603_1608Metric
+C35       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C36       | 2.2uF                        | Capacitor_SMD:C_0603_1608Metric
+C37       | 2.2uF                        | Capacitor_SMD:C_0603_1608Metric
+C38       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C39       | 1uF                          | Capacitor_SMD:C_0603_1608Metric
+C40       | 100nF                        | Capacitor_SMD:C_0603_1608Metric
+C42       | 4.7uF                        | Capacitor_SMD:C_0603_1608Metric
+D1        | LED                          | LED_SMD:LED_0603_1608Metric
+D2        | LED                          | LED_SMD:LED_0603_1608Metric
+D3        | LED                          | LED_SMD:LED_0603_1608Metric
+D4        | LED                          | LED_SMD:LED_0603_1608Metric
+FB1       | Murata BLM21PG601SN1D        | Inductor_SMD:L_0805_2012Metric
+J1        | DX07S016JA1R1500             | Connector_USB:USB_C_Receptacle_JAE_DX07S016JA1R1500
+J3        | SM02B-GHS-TB                 | Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal
+J4        | 693072010801                 | Connector_Card:microSD_HC_Wuerth_693072010801
+J5        | FTSH-105-01-L-DV-K           | Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD
+J6        | Conn_01x03                    | Connector_JST:JST_PH_S3B-PH-SM4-TB_1x03-1MP_P2.00mm_Horizontal
+L1        | XFL4020-152MEC               | Piezo_Audio:Coilcraft_XFL4020
+R1        | 5.1K                         | Resistor_SMD:R_0603_1608Metric
+R2        | 5.1K                         | Resistor_SMD:R_0603_1608Metric
+R3        | 261K                         | Resistor_SMD:R_0603_1608Metric
+R4        | 100K                         | Resistor_SMD:R_0603_1608Metric
+R5        | 2.21K                        | Resistor_SMD:R_0603_1608Metric
+R6        | 2.2K                         | Resistor_SMD:R_0805_2012Metric
+R7        | 1.62K                        | Resistor_SMD:R_0603_1608Metric
+R8        | 10K                          | Resistor_SMD:R_0603_1608Metric
+R9        | 1.78K                        | Resistor_SMD:R_0603_1608Metric
+R10       | 316K                         | Resistor_SMD:R_0603_1608Metric
+R11       | 100K                         | Resistor_SMD:R_0603_1608Metric
+R12       | 33K                          | Resistor_SMD:R_0603_1608Metric
+R13       | 47K                          | Resistor_SMD:R_0603_1608Metric
+R14       | 47K                          | Resistor_SMD:R_0603_1608Metric
+R15       | 10M                          | Resistor_SMD:R_0603_1608Metric
+R16       | 1K                           | Resistor_SMD:R_0603_1608Metric
+R17       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R18       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R19       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R20       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R21       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R22       | 22                           | Resistor_SMD:R_0603_1608Metric
+R23       | 22                           | Resistor_SMD:R_0603_1608Metric
+R24       | 22                           | Resistor_SMD:R_0603_1608Metric
+R25       | 22                           | Resistor_SMD:R_0603_1608Metric
+R26       | 22                           | Resistor_SMD:R_0603_1608Metric
+R27       | 22                           | Resistor_SMD:R_0603_1608Metric
+R28       | 100K                         | Resistor_SMD:R_0603_1608Metric
+R29       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R30       | 2.2K                         | Resistor_SMD:R_0603_1608Metric
+R31       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R32       | 1K                           | Resistor_SMD:R_0603_1608Metric
+R33       | 1K                           | Resistor_SMD:R_0603_1608Metric
+R34       | 1.5K                         | Resistor_SMD:R_0603_1608Metric
+R35       | 10K                          | Resistor_SMD:R_0603_1608Metric
+R36       | 82K                          | Resistor_SMD:R_0603_1608Metric
+SW1       | RS-282G05A3                  | Button_Switch_SMD:SW_SPST_CK_RS282G05A3
+SW2       | PTS810SJK250SMTRLFS          | Button_Switch_SMD:SW_SPST_PTS810
+SW3       | PTS810SJK250SMTRLFS          | Button_Switch_SMD:SW_SPST_PTS810
+SW4       | PTS810SJK250SMTRLFS          | Button_Switch_SMD:SW_SPST_PTS810
+U1        | STM32H755ZITx                | Package_QFP:LQFP-144_20x20mm_P0.5mm
+U2        | BQ24074RGT                   | Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias
+U3        | USBLC6-2SC6                  | Package_TO_SOT_SMD:SOT-23-6
+U5        | TPS63070RNMR                 | Piezo_Audio:TI_RNM0015A_VQFN-HR-15_3x2.5mm
+U6        | OPA2376xxD                   | Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+U7        | TPS259470ARPWR               | Piezo_Audio:TI_RPW0010A_VQFN-HR-10_2x2mm
+Y2        | ECS-80-8-33-JGN-TR3          | Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
+
+Verification performed:
+- Physical component references: 99
+- Blank footprint assignments: 0
+- Unresolved footprint files: 0
+- Symbol-pin/footprint-pad compatibility issues: 0
+- Latest schematic ERC violations: 0
+- Latest PCB DRC: 14 silkscreen warnings, 0 unconnected items, 0 footprint errors
+
+Project-local footprints:
+- Piezo_Audio.pretty/Coilcraft_XFL4020.kicad_mod
+- Piezo_Audio.pretty/TI_RNM0015A_VQFN-HR-15_3x2.5mm.kicad_mod
+- Piezo_Audio.pretty/TI_RPW0010A_VQFN-HR-10_2x2mm.kicad_mod
